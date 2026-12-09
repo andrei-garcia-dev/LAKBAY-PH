@@ -1,0 +1,7 @@
+Place your MP4 video files in this folder. Use these exact filenames:
+- philippines.mp4 (homepage)
+- luzon.mp4 (Luzon page)
+- visayas.mp4 (Visayas page)
+- mindanao.mp4 (Mindanao page)
+
+The HTML video player will play these files directly inside the website. No YouTube link is used.
